@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  Lulusan S1 Teknik Informatika (Cumlaude, IPK 3,69) Universitas Duta Bangsa Surakarta yang berfokus pada pengolahan data, <i>text mining</i>, <i>machine learning</i>, dan perancangan <i>dashboard</i> interaktif untuk mendukung pengambilan keputusan berbasis data.
+  Lulusan S1 Teknik Informatika (Cumlaude, IPK 3,69) Universitas Duta Bangsa Surakarta yang berfokus di bidang DATA ANALYST: pengolahan data, <i>text mining</i>, <i>machine learning</i>, dan perancangan <i>dashboard</i> interaktif untuk mendukung pengambilan keputusan berbasis data.
 </p>
 
 ---
