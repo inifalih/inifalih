@@ -81,7 +81,7 @@
 <h3 align="center">📈 GitHub Analytics & Activity</h3>
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=inifalih&show_icons=true&theme=buefy&include_all_commits=true&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=inifalih&show_icons=true&theme=buefy&count_private=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inifalih&layout=compact&langs_count=6&theme=buefy" />
 </p>
 
